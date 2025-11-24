@@ -1,0 +1,24 @@
+{
+  "name": "playwright-mockproject",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/trapt-0809/Playwright-mockProject.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/trapt-0809/Playwright-mockProject/issues"
+  },
+  "homepage": "https://github.com/trapt-0809/Playwright-mockProject#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.56.1",
+    "@types/node": "^24.10.1"
+  }
+}
